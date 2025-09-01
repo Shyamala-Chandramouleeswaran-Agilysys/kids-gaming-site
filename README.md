@@ -28,3 +28,5 @@ This project includes several `TODO` markers for student exercises:
     -   Display the slogan from `branding.json` in the hero section.
 -   **JSON (`data/games.json`):**
     -   Add a new game to the `games` array. Make sure to include all the required fields.
+"# kids-gaming-site1" 
+"# kids-gaming-site1" 
