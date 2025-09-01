@@ -1,0 +1,31 @@
+{
+    "siteTitle": "Awesome Kids Games",
+    "tagline": "Fun and learning combined!",
+    "countdownTarget": "2025-12-31T23:59:59",
+    "games": [
+        {
+            "id": 1,
+            "name": "Math Whiz",
+            "description": "A fun game to improve your math skills.",
+            "thumb": "assets/images/math-whiz.png",
+            "difficulty": "easy",
+            "url": "games/math-whiz.html"
+        },
+        {
+            "id": 2,
+            "name": "Word Finder",
+            "description": "Find hidden words in a grid.",
+            "thumb": "assets/images/word-finder.png",
+            "difficulty": "medium",
+            "url": "games/word-finder.html"
+        },
+        {
+            "id": 3,
+            "name": "Puzzle Master",
+            "description": "Solve challenging puzzles.",
+            "thumb": "assets/images/puzzle-master.png",
+            "difficulty": "hard",
+            "url": "games/puzzle-master.html"
+        }
+    ]
+}
